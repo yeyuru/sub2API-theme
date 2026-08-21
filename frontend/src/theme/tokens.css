@@ -1,0 +1,21 @@
+:root {
+  --ui-font-sans: "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", "Segoe UI", sans-serif;
+  --ui-font-display: "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --ui-radius-sm: 10px;
+  --ui-radius-md: 16px;
+  --ui-radius-lg: 22px;
+  --ui-radius-pill: 999px;
+  --ui-motion-fast: 160ms;
+  --ui-motion-base: 220ms;
+  --ui-motion-slow: 360ms;
+  --ui-content-max: 1480px;
+  --ui-control-height: 42px;
+}
+
+html[data-theme='light'] {
+  color-scheme: light;
+}
+
+html[data-theme='dark'] {
+  color-scheme: dark;
+}

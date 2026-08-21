@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">星轨漫游品牌徽章</title>
+  <desc id="desc">蓝灰长发 Q 版少女与星轨丝带组成的品牌徽章</desc>
+  <circle cx="64" cy="64" r="57" fill="#f4f9ff" stroke="#a9cbe8" stroke-width="3"/>
+  <circle cx="64" cy="64" r="50" fill="#dcecf9"/>
+  <path d="M19 81c13-14 29-19 46-17 16 2 30 10 44 24" fill="none" stroke="#6ba8d6" stroke-width="5" stroke-linecap="round"/>
+  <path d="M22 91c17-11 33-14 48-10 13 3 24 10 36 22" fill="none" stroke="#e6b36e" stroke-width="2.8" stroke-linecap="round" opacity=".95"/>
+  <path d="M31 83c-5-20-2-40 10-52 9-9 22-13 35-9 16 4 27 18 29 38 2 17-2 32-10 43l-12-9-8 13-12-11-13 10-8-13Z" fill="#7188ae" stroke="#3f5d83" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M37 53c-3 15-1 29 5 42l11-10-4-17Z" fill="#5e77a2"/>
+  <path d="M90 53c4 15 2 29-4 42L75 85l4-17Z" fill="#5e77a2"/>
+  <path d="M42 53c0-13 9-23 21-23s22 10 22 23v20c0 13-9 22-22 22S42 86 42 73V53Z" fill="#ffe8dc" stroke="#516d94" stroke-width="1.8"/>
+  <path d="M43 56c2-14 10-23 21-23 10 0 19 8 22 21l-8-5-5 8-8-10-8 9-7-5-5 8Z" fill="#8097ba"/>
+  <path d="M50 68c3-3 7-3 10 0M68 68c3-3 7-3 10 0" fill="none" stroke="#385777" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="55" cy="71" rx="3" ry="3.6" fill="#416c9b"/>
+  <ellipse cx="73" cy="71" rx="3" ry="3.6" fill="#416c9b"/>
+  <circle cx="56" cy="69.8" r="1.15" fill="#fff"/>
+  <circle cx="74" cy="69.8" r="1.15" fill="#fff"/>
+  <path d="M61 82c2.3 1.8 4.7 1.8 7 0" fill="none" stroke="#c77f98" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M84 39l3.2-6.2 3.2 6.2 6.2 3.2-6.2 3.2-3.2 6.2-3.2-6.2-6.2-3.2Z" fill="#e5b36d" stroke="#b98343" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M48 91c5 5 10 7 16 7s11-2 16-7l5 9-10-3-6 8-6-7-7 7-5-8-9 3Z" fill="#e7b8cc" stroke="#a97091" stroke-width="1.3" stroke-linejoin="round"/>
+  <path d="M25 41l1.3 3.2 3.2 1.3-3.2 1.3-1.3 3.2-1.3-3.2-3.2-1.3 3.2-1.3ZM104 76l1 2.4 2.4 1-2.4 1-1 2.4-1-2.4-2.4-1 2.4-1Z" fill="#d4a35e"/>
+</svg>

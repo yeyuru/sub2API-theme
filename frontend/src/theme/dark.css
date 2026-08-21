@@ -1,0 +1,37 @@
+html[data-theme='dark'],
+html.dark {
+  --ui-bg: #081a33;
+  --ui-bg-soft: #0b2140;
+  --ui-surface: #102b4f;
+  --ui-surface-soft: #12355e;
+  --ui-surface-raised: #17416f;
+  --ui-surface-muted: #0d2443;
+  --ui-sidebar: #07162c;
+  --ui-sidebar-text: #dbeaf8;
+  --ui-sidebar-muted: #8faec8;
+  --ui-border: rgba(126, 188, 230, 0.24);
+  --ui-border-strong: rgba(137, 201, 239, 0.42);
+  --ui-text: #eaf4ff;
+  --ui-text-secondary: #b6cde1;
+  --ui-text-muted: #91abc3;
+  --ui-primary: #6da8dc;
+  --ui-primary-hover: #83bce9;
+  --ui-primary-soft: rgba(109, 168, 220, 0.18);
+  --ui-accent: #84c3e9;
+  --ui-accent-soft: rgba(132, 195, 233, 0.18);
+  --ui-lilac: #b6a7ec;
+  --ui-lilac-soft: rgba(182, 167, 236, 0.18);
+  --ui-gold: #e0ba79;
+  --ui-gold-soft: rgba(224, 186, 121, 0.18);
+  --ui-success: #5bd2b5;
+  --ui-success-soft: rgba(91, 210, 181, 0.18);
+  --ui-warning: #f0ae68;
+  --ui-warning-soft: rgba(240, 174, 104, 0.18);
+  --ui-danger: #ff8298;
+  --ui-danger-soft: rgba(255, 130, 152, 0.18);
+  --ui-shadow: 0 22px 52px rgba(1, 8, 21, 0.34);
+  --ui-shadow-soft: 0 12px 30px rgba(1, 8, 21, 0.24);
+  --ui-focus: rgba(132, 195, 233, 0.42);
+  --ui-overlay: rgba(1, 8, 21, 0.66);
+  --ui-pattern-line: rgba(132, 195, 233, 0.08);
+}

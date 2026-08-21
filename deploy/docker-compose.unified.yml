@@ -1,0 +1,70 @@
+# Sub2API 统一网关本地源码构建覆盖配置
+#
+# 与官方 deploy/docker-compose.local.yml 叠加使用：
+# docker compose -f docker-compose.local.yml -f docker-compose.unified.yml up -d --build
+#
+# PostgreSQL、Redis、健康检查和相对目录持久化继续由官方 local compose 提供。
+services:
+  sub2api:
+    image: ${SUB2API_IMAGE:-sub2api:unified-local}
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      args:
+        GOPROXY: ${GOPROXY:-https://goproxy.cn,direct}
+        GOSUMDB: ${GOSUMDB:-sum.golang.google.cn}
+    # 清空官方 local compose 的公网端口，由主题代理接管 18473。
+    ports: !reset []
+    environment:
+      # 定制后端只允许通过本地源码重建更新，禁止官方二进制原地覆盖扩展。
+      - SUB2API_CUSTOM_BUILD=${SUB2API_CUSTOM_BUILD:-true}
+
+  # 主题资源只在首次启动或主题指纹变化时写入持久化目录；后端更新不会覆盖它。
+  sub2api-theme-init:
+    image: ${SUB2API_THEME_IMAGE:-sub2api:theme-local}
+    build:
+      context: ..
+      dockerfile: deploy/theme-assets.Dockerfile
+      args:
+        NODE_IMAGE: ${NODE_IMAGE:-node:24-alpine}
+    restart: "no"
+    environment:
+      THEME_REFRESH: ${THEME_REFRESH:-false}
+    command:
+      - /bin/sh
+      - -c
+      - >
+        set -eu;
+        if [ "$$THEME_REFRESH" = "true" ] || [ ! -f /theme/.star-route-theme ] || [ ! -f /theme/.theme-build-id ] || [ "$$(cat /theme/.theme-build-id)" != "$$(cat /opt/theme/.theme-build-id)" ]; then
+          find /theme -mindepth 1 -maxdepth 1 -exec rm -rf {} +;
+          cp -a /opt/theme/. /theme/;
+          touch /theme/.star-route-theme;
+        fi
+    volumes:
+      - ./data/theme-dist:/theme
+    networks:
+      - sub2api-network
+
+  # 独立主题代理：静态资源持久化，API 和网关请求仍交给 Go 后端。
+  sub2api-theme:
+    image: nginx:1.27-alpine
+    container_name: sub2api-theme
+    restart: unless-stopped
+    depends_on:
+      sub2api:
+        condition: service_healthy
+      sub2api-theme-init:
+        condition: service_completed_successfully
+    ports:
+      - "${BIND_HOST:-0.0.0.0}:${SERVER_PORT:-18473}:80"
+    volumes:
+      - ./data/theme-dist:/usr/share/nginx/html:ro
+      - ./theme/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - sub2api-network
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -T 5 -O /dev/null http://127.0.0.1/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s

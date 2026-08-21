@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">星轨漫游</title>
+  <desc id="desc">蓝色星轨与金色小星星组成的品牌标记</desc>
+  <defs>
+    <linearGradient id="sky" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8bd0ec"/>
+      <stop offset="1" stop-color="#4f78b6"/>
+    </linearGradient>
+    <linearGradient id="tail" x1="30" y1="104" x2="98" y2="26" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d4eefa" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#f7fbff" stop-opacity=".94"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="118" height="118" rx="34" fill="url(#sky)"/>
+  <path d="M23 91c28-30 42-61 78-63 7 0 10 4 9 10-6 34-37 59-78 68" fill="none" stroke="url(#tail)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M35 89c22-17 30-39 56-45" fill="none" stroke="#e9f7ff" stroke-width="3" stroke-linecap="round" opacity=".92"/>
+  <path d="m91 25 3.4 8.6 8.6 3.4-8.6 3.4-3.4 8.6-3.4-8.6-8.6-3.4 8.6-3.4Z" fill="#e5bd72"/>
+  <circle cx="31" cy="35" r="4" fill="#f7fbff" opacity=".88"/>
+  <circle cx="101" cy="82" r="3" fill="#d8ecf9" opacity=".92"/>
+  <path d="M29 98c24-9 46-23 62-44" fill="none" stroke="#38547f" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+</svg>

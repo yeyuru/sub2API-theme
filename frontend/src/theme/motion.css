@@ -1,0 +1,31 @@
+.theme-float {
+  animation: theme-float 5s ease-in-out infinite;
+}
+
+.theme-pulse-dot {
+  animation: theme-pulse-dot 2.2s ease-in-out infinite;
+}
+
+@keyframes theme-float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-1deg);
+  }
+
+  50% {
+    transform: translateY(-7px) rotate(1deg);
+  }
+}
+
+@keyframes theme-pulse-dot {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.9);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
